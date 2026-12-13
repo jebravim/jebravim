@@ -34,7 +34,7 @@ Sou estudante de Ciência da Computação e desenvolvedor Full Stack em formaç�
 
 ## Experiência
 
-### Estagiário de TI | Rizzo Park *(Out/2025 – Atual)*
+### Assistente de TI | Rizzo Park *(Out/2025 – Atual)*
 
 - Administração e manutenção de bancos de dados.
 - Gerenciamento de e-mails corporativos.
