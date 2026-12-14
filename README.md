@@ -1,23 +1,21 @@
 # Olá, eu sou José Eduardo Bravim Barbosa
 
-Estudante de Ciência da Computação na UNIMAX Indaiatuba.
+Desenvolvedor full stack em formação, com foco em **C#/.NET** e **React/Next.js/TypeScript**, além de **Python**. Estudante de Ciência da Computação na UNIMAX Indaiatuba (conclusão prevista para junho/2028) e Assistente de TI na Rizzo Park, com experiência prática em infraestrutura, redes, bancos de dados e suporte técnico.
 
-Sou estudante de Ciência da Computação e desenvolvedor Full Stack em formação, com foco em Java, Spring Boot e React. Atualmente atuo como assistente de TI, onde adquiro experiência prática em infraestrutura, redes, bancos de dados e suporte técnico. Busco aplicar esses conhecimentos no desenvolvimento de aplicações modernas, APIs REST e soluções escaláveis, sempre seguindo boas práticas de desenvolvimento e aprendizado contínuo.
+Busco oportunidade de estágio/júnior em desenvolvimento de software para aplicar o que construo nos projetos abaixo — aplicações web completas, APIs REST e bancos de dados — seguindo boas práticas e aprendizado contínuo.
 
 ## Tecnologias
 
 ### Back-end
-- Java
-- Spring Boot
-- Python
-- C
-- C#
+- C# / .NET (ASP.NET Core Web API, Entity Framework Core)
+- Python (Flask)
+- APIs REST
+- Java / Spring Boot *(em estudo)*
 
 ### Front-end
-- React
-- JavaScript
-- HTML5
-- CSS3
+- React / Next.js
+- TypeScript / JavaScript
+- HTML5 / CSS3
 
 ### Banco de Dados
 - PostgreSQL
@@ -25,10 +23,18 @@ Sou estudante de Ciência da Computação e desenvolvedor Full Stack em formaç�
 - SQL
 
 ### Ferramentas
-- Git
-- GitHub
-- Docker
+- Git / GitHub
+- Docker (básico)
 - DBeaver
+
+---
+
+## Projetos em destaque
+
+- **[MyCar Signature](https://github.com/jebravim/mycar)** — PWA em Next.js/TypeScript com PostgreSQL para organizar manutenções, despesas e lembretes do carro. No ar: https://mycar-br.vercel.app
+- **[Sistema de Controle de Gastos Residenciais](https://github.com/jebravim/Sistema-de-controle-de-gastos-residenciais)** — API ASP.NET Core (.NET 8) com EF Core e front-end React/TypeScript para controle de gastos da casa.
+- **[Helpdesk TI](https://github.com/jebravim/helpdesk-ti)** — Sistema web de chamados de TI em Python/Flask com PostgreSQL, dashboard, filtros e histórico.
+- **[Steel & Co](https://github.com/jebravim/steelco-oficial)** — Site e PWA de empresa real, com calculadora de orçamento e área protegida de funcionários.
 
 ---
 
@@ -42,7 +48,7 @@ Sou estudante de Ciência da Computação e desenvolvedor Full Stack em formaç�
 - Suporte técnico presencial e remoto.
 - Diagnóstico e resolução de problemas de infraestrutura.
 
-### Estagiário de TI | Dezembro/2024 – Março/2025
+### Estagiário de TI | Steel & Co *(Dez/2024 – Mar/2025)*
 
 - Auxílio na utilização do sistema interno da empresa.
 - Manutenção e otimização do site institucional.
@@ -52,31 +58,20 @@ Sou estudante de Ciência da Computação e desenvolvedor Full Stack em formaç�
 
 ## Atualmente estudando
 
-- Java
-- Spring Boot
-- React
+- Java / Spring Boot
 - Docker
 - APIs REST
 
 ---
 
-## Projetos em destaque
-
-🔹 https://github.com/jebravim/Sistema-de-controle-de-gastos-residenciais          
-🔹 https://github.com/jebravim/Sistema-de-frota
-🔹 https://github.com/jebravim/mycar
-
----
-
 ## Idiomas
 
-- 🇧🇷 Português (Nativo)
-- 🇺🇸 Inglês (Intermediário)
-- 🇮🇪 Intercâmbio de 6 meses na Irlanda
+- 🇧🇷 Português (nativo)
+- 🇺🇸 Inglês intermediário (B1) — intercâmbio de 6 meses na Irlanda 🇮🇪
 
 ---
 
 ## Contato
 
--  E-mail: jebravim@gmail.com
--  LinkedIn: https://www.linkedin.com/in/jos%C3%A9-eduardo-bravim-barbosa/
+- E-mail: jebravim@gmail.com
+- LinkedIn: https://www.linkedin.com/in/jos%C3%A9-eduardo-bravim-barbosa/
