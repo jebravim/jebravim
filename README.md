@@ -34,7 +34,7 @@ Busco oportunidade de estágio/júnior em desenvolvimento de software para aplic
 - **[MyCar Signature](https://github.com/jebravim/mycar)** — PWA em Next.js/TypeScript com PostgreSQL para organizar manutenções, despesas e lembretes do carro. No ar: https://mycar-br.vercel.app
 - **[Sistema de Controle de Gastos Residenciais](https://github.com/jebravim/Sistema-de-controle-de-gastos-residenciais)** — API ASP.NET Core (.NET 8) com EF Core e front-end React/TypeScript para controle de gastos da casa.
 - **[Helpdesk TI](https://github.com/jebravim/helpdesk-ti)** — Sistema web de chamados de TI em Python/Flask com PostgreSQL, dashboard, filtros e histórico.
-- **[Steel & Co](https://github.com/jebravim/steelco-oficial)** — Site e PWA de empresa real, com calculadora de orçamento e área protegida de funcionários.
+- **[Steel & Co](https://github.com/jebravim/steelco-oficial)** — Site e PWA de empresa real, com calculadora de orçamento e área protegida de funcionários. No ar: https://steelco-oficial.vercel.app/
 
 ---
 
